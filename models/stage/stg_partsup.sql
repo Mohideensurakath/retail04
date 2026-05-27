@@ -1,0 +1,16 @@
+WITH source AS (
+
+    SELECT *
+    FROM {{ source('raw', 'partsupp') }}
+
+)
+
+SELECT
+    PS_PARTKEY::NUMBER      AS PS_PARTKEY,
+    PS_SUPPKEY::NUMBER      AS PS_SUPPKEY,
+    PS_AVAILQTY::NUMBER     AS PS_AVAILQTY,
+    PS_SUPPLYCOST::NUMBER   AS PS_SUPPLYCOST,
+    PS_COMMENT::STRING      AS PS_COMMENT,
+    PN::STRING              AS PN
+
+FROM source

@@ -1,0 +1,16 @@
+version: 2
+
+sources:
+  - name: raw
+    database: RETAIL_DB
+    schema: retail_schema
+
+    tables:
+      - name: customer
+      - name: lineitem
+      - name: orders
+      - name: nation
+      - name: region
+      - name: supplier
+      - name: parts_flattened
+      - name: partsupp
